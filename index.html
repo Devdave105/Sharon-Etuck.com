@@ -1,0 +1,631 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Sharon Etuk — UI/UX Designer & Full-Stack Web Developer based in Uyo. Specializing in beautiful digital experiences, frontend & backend development, and SEO." />
+  <meta name="keywords" content="Sharon Etuk, UI/UX Designer, Web Developer, SEO Specialist, Figma, React, Node.js, Uyo, Nigeria" />
+  <meta name="author" content="Sharon Etuk" />
+  <meta property="og:title" content="Sharon Etuk — UI/UX Designer & Web Developer" />
+  <meta property="og:description" content="Portfolio of Sharon Etuk — crafting beautiful, functional digital experiences." />
+  <meta property="og:type" content="website" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <title>Sharon Etuk | UI/UX Designer & Web Developer</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=DM+Sans:wght@300;400;500;600&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+
+  <!-- External CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ==================== NAVIGATION ==================== -->
+  <nav id="navbar">
+    <div class="nav-container">
+      <a href="#home" class="nav-logo">
+        <span class="logo-dot"></span>Sharon<span class="logo-accent">.</span>
+      </a>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home" class="nav-link active">Home</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#skills" class="nav-link">Skills</a></li>
+        <li><a href="#projects" class="nav-link">Projects</a></li>
+        <li><a href="#reviews" class="nav-link">Reviews</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+        <li><a href="#contact" class="nav-cta">Hire Me</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- ==================== HERO SECTION ==================== -->
+  <section id="home" class="hero">
+    <div class="hero-bg">
+      <img src="https://i.pinimg.com/736x/85/8e/58/858e582808f2b7a8d8d2e728eb746170.jpg" alt="Workspace background" class="hero-bg-img" />
+      <div class="hero-overlay"></div>
+    </div>
+    <div class="hero-content">
+      <p class="hero-greeting">Hello, I'm</p>
+      <h1 class="hero-name">Sharon Etuk</h1>
+      <div class="hero-titles">
+        <span class="typed-text" id="typedText"></span><span class="cursor">|</span>
+      </div>
+      <div class="hero-meta">
+        <span><i class="fas fa-map-marker-alt"></i> Uyo, Nigeria</span>
+        <span><i class="fas fa-circle-check"></i> Available for freelance</span>
+      </div>
+      <div class="hero-actions">
+        <button class="btn-primary" id="heroContactBtn">
+          <i class="fas fa-envelope"></i> Get In Touch
+        </button>
+        <a href="#projects" class="btn-outline">
+          <i class="fas fa-eye"></i> View Work
+        </a>
+      </div>
+      <div class="hero-socials">
+        <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+        <a href="#" aria-label="Dribbble"><i class="fab fa-dribbble"></i></a>
+        <a href="#" aria-label="GitHub"><i class="fab fa-github"></i></a>
+        <a href="#" aria-label="Behance"><i class="fab fa-behance"></i></a>
+      </div>
+    </div>
+    <div class="hero-scroll-hint">
+      <span>Scroll</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ==================== ABOUT SECTION ==================== -->
+  <section id="about" class="about section">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-tag">Get to know me</p>
+        <h2 class="section-title">About Me</h2>
+      </div>
+      <div class="about-grid">
+        <div class="about-image-wrap">
+          <div class="about-img-frame">
+            <img src="images/ima.jpeg" alt="Sharon Etuk — UI/UX Designer & Web Developer" class="about-img" />
+          </div>
+          <div class="about-badge">
+            <span class="badge-number">5+</span>
+            <span class="badge-label">Years Experience</span>
+          </div>
+          <div class="about-badge-2">
+            <span class="badge-number">40+</span>
+            <span class="badge-label">Projects Done</span>
+          </div>
+        </div>
+        <div class="about-content">
+          <h3 class="about-subtitle">UI/UX Designer, Full-Stack Developer & SEO Specialist</h3>
+          <p class="about-text">
+            I'm Sharon Etuk, a multidisciplinary creative technologist based in Uyo, Nigeria. I bridge the gap between beautiful design and powerful engineering — crafting digital products that are as intuitive as they are visually compelling.
+          </p>
+          <p class="about-text">
+            With over 5 years of hands-on experience, I specialize in end-to-end product development: from wireframes in Figma to pixel-perfect frontends, robust backends, and SEO-optimized deployments. I believe every pixel has a purpose and every line of code tells a story.
+          </p>
+          <div class="about-highlights">
+            <div class="highlight-item">
+              <i class="fas fa-palette"></i>
+              <div>
+                <strong>Design</strong>
+                <span>UI/UX, Figma, Prototyping, Branding</span>
+              </div>
+            </div>
+            <div class="highlight-item">
+              <i class="fas fa-code"></i>
+              <div>
+                <strong>Development</strong>
+                <span>React, Node.js, HTML/CSS, Databases</span>
+              </div>
+            </div>
+            <div class="highlight-item">
+              <i class="fas fa-search"></i>
+              <div>
+                <strong>SEO</strong>
+                <span>On-page, Technical SEO, Analytics</span>
+              </div>
+            </div>
+          </div>
+          <div class="about-languages">
+            <h4>Tools & Languages</h4>
+            <div class="lang-tags">
+              <span>Figma</span><span>HTML5</span><span>CSS3</span><span>JavaScript</span>
+              <span>React</span><span>Node.js</span><span>MongoDB</span><span>PostgreSQL</span>
+              <span>SEO Tools</span><span>Git</span><span>Photoshop</span><span>Illustrator</span>
+            </div>
+          </div>
+          <a href="#contact" class="btn-primary">
+            <i class="fas fa-download"></i> Download CV
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== SKILLS SECTION ==================== -->
+  <section id="skills" class="skills section section-alt">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-tag">What I bring</p>
+        <h2 class="section-title">My Skills</h2>
+      </div>
+      <div class="skills-grid">
+        <!-- Design Skills -->
+        <div class="skills-column">
+          <div class="skills-category-header">
+            <div class="cat-icon"><i class="fas fa-pen-nib"></i></div>
+            <h3>Design</h3>
+          </div>
+          <div class="skill-bars">
+            <div class="skill-item" data-percent="95">
+              <div class="skill-info"><span>UI/UX Design</span><span class="skill-pct">95%</span></div>
+              <div class="skill-bar"><div class="skill-fill"></div></div>
+            </div>
+            <div class="skill-item" data-percent="92">
+              <div class="skill-info"><span>Figma</span><span class="skill-pct">92%</span></div>
+              <div class="skill-bar"><div class="skill-fill"></div></div>
+            </div>
+            <div class="skill-item" data-percent="85">
+              <div class="skill-info"><span>Prototyping</span><span class="skill-pct">85%</span></div>
+              <div class="skill-bar"><div class="skill-fill"></div></div>
+            </div>
+            <div class="skill-item" data-percent="80">
+              <div class="skill-info"><span>Branding & Identity</span><span class="skill-pct">80%</span></div>
+              <div class="skill-bar"><div class="skill-fill"></div></div>
+            </div>
+            <div class="skill-item" data-percent="78">
+              <div class="skill-info"><span>Adobe Photoshop</span><span class="skill-pct">78%</span></div>
+              <div class="skill-bar"><div class="skill-fill"></div></div>
+            </div>
+            <div class="skill-item" data-percent="75">
+              <div class="skill-info"><span>Illustrator</span><span class="skill-pct">75%</span></div>
+              <div class="skill-bar"><div class="skill-fill"></div></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Dev Skills -->
+        <div class="skills-column">
+          <div class="skills-category-header">
+            <div class="cat-icon"><i class="fas fa-code"></i></div>
+            <h3>Development</h3>
+          </div>
+          <div class="skill-bars">
+            <div class="skill-item" data-percent="93">
+              <div class="skill-info"><span>HTML & CSS</span><span class="skill-pct">93%</span></div>
+              <div class="skill-bar"><div class="skill-fill"></div></div>
+            </div>
+            <div class="skill-item" data-percent="88">
+              <div class="skill-info"><span>JavaScript</span><span class="skill-pct">88%</span></div>
+              <div class="skill-bar"><div class="skill-fill"></div></div>
+            </div>
+            <div class="skill-item" data-percent="85">
+              <div class="skill-info"><span>React.js</span><span class="skill-pct">85%</span></div>
+              <div class="skill-bar"><div class="skill-fill"></div></div>
+            </div>
+            <div class="skill-item" data-percent="80">
+              <div class="skill-info"><span>Node.js / Express</span><span class="skill-pct">80%</span></div>
+              <div class="skill-bar"><div class="skill-fill"></div></div>
+            </div>
+            <div class="skill-item" data-percent="75">
+              <div class="skill-info"><span>MongoDB / PostgreSQL</span><span class="skill-pct">75%</span></div>
+              <div class="skill-bar"><div class="skill-fill"></div></div>
+            </div>
+            <div class="skill-item" data-percent="90">
+              <div class="skill-info"><span>SEO & Analytics</span><span class="skill-pct">90%</span></div>
+              <div class="skill-bar"><div class="skill-fill"></div></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Soft skills / highlights -->
+      <div class="soft-skills">
+        <div class="soft-item"><i class="fas fa-users"></i><span>Team Collaboration</span></div>
+        <div class="soft-item"><i class="fas fa-lightbulb"></i><span>Creative Problem-Solving</span></div>
+        <div class="soft-item"><i class="fas fa-clock"></i><span>On-time Delivery</span></div>
+        <div class="soft-item"><i class="fas fa-comments"></i><span>Client Communication</span></div>
+        <div class="soft-item"><i class="fas fa-mobile-alt"></i><span>Responsive Design</span></div>
+        <div class="soft-item"><i class="fas fa-rocket"></i><span>Performance Optimization</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== PROJECTS SECTION ==================== -->
+  <section id="projects" class="projects section">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-tag">My portfolio</p>
+        <h2 class="section-title">Featured Projects</h2>
+      </div>
+      <div class="project-filters">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="uiux">UI/UX Design</button>
+        <button class="filter-btn" data-filter="webdev">Web Development</button>
+      </div>
+      <div class="projects-grid" id="projectsGrid">
+
+        <!-- Project 1 -->
+        <div class="project-card" data-category="uiux">
+          <div class="project-img-wrap">
+            <img src="https://i.pinimg.com/1200x/1c/c5/72/1cc5723cb431cf7bdf0df3b78c75797f.jpg" alt="FinPay App UI Design" />
+            <div class="project-overlay">
+              <a href="#" class="project-view-btn"><i class="fas fa-external-link-alt"></i> Live Preview</a>
+            </div>
+            <span class="project-badge uiux-badge">UI/UX</span>
+          </div>
+          <div class="project-info">
+            <h3>FinPay Mobile App</h3>
+            <p>A clean and intuitive mobile banking app UI with a dark-mode dashboard, transaction flows, and accessibility-first design principles.</p>
+            <div class="project-tags"><span>Figma</span><span>Prototyping</span><span>Design System</span></div>
+          </div>
+        </div>
+
+        <!-- Project 2 -->
+        <div class="project-card" data-category="webdev">
+          <div class="project-img-wrap">
+            <img src="https://i.pinimg.com/1200x/f5/c8/b8/f5c8b8046147750cb2ef24bed09fe504.jpg" alt="E-Commerce Website" />
+            <div class="project-overlay">
+              <a href="#" class="project-view-btn"><i class="fas fa-external-link-alt"></i> Live Preview</a>
+            </div>
+            <span class="project-badge webdev-badge">Web Dev</span>
+          </div>
+          <div class="project-info">
+            <h3>LuxCart E-Commerce</h3>
+            <p>Full-stack e-commerce platform built with React, Node.js, and MongoDB. Features cart management, Stripe payments, and an SEO-optimized product catalogue.</p>
+            <div class="project-tags"><span>React</span><span>Node.js</span><span>MongoDB</span></div>
+          </div>
+        </div>
+
+        <!-- Project 3 -->
+        <div class="project-card" data-category="uiux">
+          <div class="project-img-wrap">
+            <img src="https://i.pinimg.com/1200x/13/58/21/1358213306b22a456793c488058f480b.jpg" alt="Health App UI" />
+            <div class="project-overlay">
+              <a href="#" class="project-view-btn"><i class="fas fa-external-link-alt"></i> Live Preview</a>
+            </div>
+            <span class="project-badge uiux-badge">UI/UX</span>
+          </div>
+          <div class="project-info">
+            <h3>WellNest Health App</h3>
+            <p>Health & wellness mobile app UI designed in Figma with patient onboarding, appointment booking, and medication tracker flows.</p>
+            <div class="project-tags"><span>Figma</span><span>UX Research</span><span>Wireframing</span></div>
+          </div>
+        </div>
+
+        <!-- Hidden projects (shown on "View More") -->
+        <div class="project-card hidden-project" data-category="webdev">
+          <div class="project-img-wrap">
+            <img src="https://i.pinimg.com/1200x/e3/c7/7f/e3c77ffe78bb17f5f0b64aa4102083a8.jpg" alt="Real Estate Website" />
+            <div class="project-overlay">
+              <a href="#" class="project-view-btn"><i class="fas fa-external-link-alt"></i> Live Preview</a>
+            </div>
+            <span class="project-badge webdev-badge">Web Dev</span>
+          </div>
+          <div class="project-info">
+            <h3>HomeFinder Real Estate</h3>
+            <p>A responsive real estate listing platform with advanced search, map integration, and agent CRM backend built with React and PostgreSQL.</p>
+            <div class="project-tags"><span>React</span><span>PostgreSQL</span><span>SEO</span></div>
+          </div>
+        </div>
+
+        <div class="project-card hidden-project" data-category="uiux">
+          <div class="project-img-wrap">
+            <img src="https://i.pinimg.com/736x/6f/a1/fc/6fa1fcbb958db21229817a00f10732d8.jpg" alt="Brand Identity Design" />
+            <div class="project-overlay">
+              <a href="#" class="project-view-btn"><i class="fas fa-external-link-alt"></i> Live Preview</a>
+            </div>
+            <span class="project-badge uiux-badge">UI/UX</span>
+          </div>
+          <div class="project-info">
+            <h3>Bloom Brand Identity</h3>
+            <p>Complete brand identity system for a luxury skincare brand — logo, colour palette, typography, and brand guidelines delivered in Figma.</p>
+            <div class="project-tags"><span>Branding</span><span>Figma</span><span>Illustrator</span></div>
+          </div>
+        </div>
+
+        <div class="project-card hidden-project" data-category="webdev">
+          <div class="project-img-wrap">
+            <img src="https://i.pinimg.com/736x/04/17/80/04178000170bf1ca61bc8864ea763d16.jpg" alt="SaaS Dashboard" />
+            <div class="project-overlay">
+              <a href="#" class="project-view-btn"><i class="fas fa-external-link-alt"></i> Live Preview</a>
+            </div>
+            <span class="project-badge webdev-badge">Web Dev</span>
+          </div>
+          <div class="project-info">
+            <h3>Analytics SaaS Dashboard</h3>
+            <p>Data-rich analytics dashboard with real-time charts, user management, and role-based access control. Stack: React, Node.js, Redis.</p>
+            <div class="project-tags"><span>React</span><span>Node.js</span><span>Redis</span></div>
+          </div>
+        </div>
+
+      </div>
+      <div class="projects-cta">
+        <button class="btn-outline" id="viewMoreBtn">
+          <i class="fas fa-plus"></i> View More Projects
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== REVIEWS SECTION ==================== -->
+  <section id="reviews" class="reviews section section-alt">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-tag">What clients say</p>
+        <h2 class="section-title">Client Reviews</h2>
+        <div class="google-badge">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/Google_2015_logo.svg/272px-Google_2015_logo.svg.png" alt="Google" height="20" />
+          <span>★ 5.0 • 12 reviews</span>
+        </div>
+      </div>
+      <div class="reviews-grid" id="reviewsGrid">
+
+        <div class="review-card">
+          <div class="review-header">
+            <div class="reviewer-avatar" style="background: #e8b4d0;">CE</div>
+            <div class="reviewer-info">
+              <strong>Chidi Emeka</strong>
+              <span>CEO, TechHive Lagos</span>
+            </div>
+            <div class="review-stars">★★★★★</div>
+          </div>
+          <p class="review-text">"Sharon redesigned our entire platform and it's unrecognizable — in the best way. Our user engagement went up 60% in the first month. She's incredibly talented and professional."</p>
+          <span class="review-date">January 2025</span>
+        </div>
+
+        <div class="review-card">
+          <div class="review-header">
+            <div class="reviewer-avatar" style="background: #b4d4e8;">AF</div>
+            <div class="reviewer-info">
+              <strong>Amaka Fidelis</strong>
+              <span>Founder, Bloom Skincare</span>
+            </div>
+            <div class="review-stars">★★★★★</div>
+          </div>
+          <p class="review-text">"Sharon created my brand identity from scratch and I'm obsessed. She listened carefully, delivered beyond expectations, and the turnaround was fast. Will definitely work with her again!"</p>
+          <span class="review-date">March 2025</span>
+        </div>
+
+        <div class="review-card">
+          <div class="review-header">
+            <div class="reviewer-avatar" style="background: #d4e8b4;">RO</div>
+            <div class="reviewer-info">
+              <strong>Roland Okafor</strong>
+              <span>Product Manager, Fintech Startup</span>
+            </div>
+            <div class="review-stars">★★★★★</div>
+          </div>
+          <p class="review-text">"Working with Sharon on our mobile app UI was a seamless experience. Her Figma prototypes were so detailed the dev team had zero questions. She's the complete package."</p>
+          <span class="review-date">February 2025</span>
+        </div>
+
+        <div class="review-card">
+          <div class="review-header">
+            <div class="reviewer-avatar" style="background: #e8d4b4;">NU</div>
+            <div class="reviewer-info">
+              <strong>Ngozi Uche</strong>
+              <span>Director, EduReach NGO</span>
+            </div>
+            <div class="review-stars">★★★★★</div>
+          </div>
+          <p class="review-text">"Sharon built our website from scratch and optimised it for Google. We now rank on page 1 for our key terms. Her SEO knowledge is exceptional. Highly recommend!"</p>
+          <span class="review-date">December 2024</span>
+        </div>
+
+      </div>
+      <div class="review-cta">
+        <button class="btn-outline" id="leaveReviewBtn">
+          <i class="fab fa-google"></i> Leave a Review
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== CONTACT SECTION ==================== -->
+  <section id="contact" class="contact section">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-tag">Let's work together</p>
+        <h2 class="section-title">Get In Touch</h2>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-info">
+          <h3>Ready to start your project?</h3>
+          <p>Whether you need a full product design, a blazing-fast website, or an SEO strategy — I'm here to help turn your vision into reality.</p>
+          <div class="contact-details">
+            <div class="contact-item">
+              <div class="contact-icon"><i class="fas fa-phone"></i></div>
+              <div>
+                <strong>Phone</strong>
+                <a href="tel:09160325238">09160325238</a>
+              </div>
+            </div>
+            <div class="contact-item">
+              <div class="contact-icon"><i class="fas fa-envelope"></i></div>
+              <div>
+                <strong>Email</strong>
+                <a href="mailto:sharon@example.com">sharon@sharonetuk.com</a>
+              </div>
+            </div>
+            <div class="contact-item">
+              <div class="contact-icon"><i class="fas fa-map-marker-alt"></i></div>
+              <div>
+                <strong>Location</strong>
+                <span>Uyo, Akwa Ibom, Nigeria</span>
+              </div>
+            </div>
+          </div>
+          <div class="contact-socials">
+            <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+            <a href="#" aria-label="Dribbble"><i class="fab fa-dribbble"></i></a>
+            <a href="#" aria-label="GitHub"><i class="fab fa-github"></i></a>
+            <a href="#" aria-label="Behance"><i class="fab fa-behance"></i></a>
+            <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+          </div>
+        </div>
+        <div class="contact-form-wrap">
+          <form id="contactForm" class="contact-form" novalidate>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="contactName">Full Name</label>
+                <input type="text" id="contactName" name="name" placeholder="Your full name" required />
+              </div>
+              <div class="form-group">
+                <label for="contactEmail">Email Address</label>
+                <input type="email" id="contactEmail" name="email" placeholder="your@email.com" required />
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="contactSubject">Subject</label>
+              <input type="text" id="contactSubject" name="subject" placeholder="Project enquiry, collaboration, etc." />
+            </div>
+            <div class="form-group">
+              <label for="contactMessage">Message</label>
+              <textarea id="contactMessage" name="message" rows="5" placeholder="Tell me about your project..." required></textarea>
+            </div>
+            <button type="submit" class="btn-primary btn-full">
+              <i class="fas fa-paper-plane"></i> Send Message
+            </button>
+            <p class="form-note" id="formStatus"></p>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== AD PLACEHOLDER ==================== -->
+  <!-- AD SECTION: Replace with Google AdSense or other ad scripts -->
+  <div class="ad-placeholder" id="adSection">
+    <!-- <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-XXXXXXX" crossorigin="anonymous"></script> -->
+    <!-- <ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-XXXXXXX" data-ad-slot="XXXXXXX" data-ad-format="auto"></ins> -->
+  </div>
+
+  <!-- ==================== FOOTER ==================== -->
+  <footer class="footer">
+    <div class="footer-top">
+      <div class="container footer-grid">
+        <div class="footer-brand">
+          <a href="#home" class="nav-logo footer-logo">Sharon<span class="logo-accent">.</span></a>
+          <p>Crafting digital experiences that blend beauty, function, and purpose. Based in Uyo, Nigeria.</p>
+          <div class="footer-socials">
+            <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+            <a href="#" aria-label="Dribbble"><i class="fab fa-dribbble"></i></a>
+            <a href="#" aria-label="GitHub"><i class="fab fa-github"></i></a>
+            <a href="#" aria-label="Behance"><i class="fab fa-behance"></i></a>
+            <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+          </div>
+        </div>
+        <div class="footer-links">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#reviews">Reviews</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-services">
+          <h4>Services</h4>
+          <ul>
+            <li><a href="#">UI/UX Design</a></li>
+            <li><a href="#">Web Development</a></li>
+            <li><a href="#">Brand Identity</a></li>
+            <li><a href="#">SEO Optimization</a></li>
+            <li><a href="#">Figma Prototyping</a></li>
+          </ul>
+        </div>
+        <div class="footer-newsletter">
+          <h4>Stay Updated</h4>
+          <p>Get design tips and project updates straight to your inbox.</p>
+          <form class="newsletter-form" id="newsletterForm">
+            <input type="email" placeholder="your@email.com" required />
+            <button type="submit"><i class="fas fa-arrow-right"></i></button>
+          </form>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container footer-bottom-inner">
+        <p>© <span id="footerYear"></span> Sharon Etuk. All rights reserved.</p>
+        <p>Designed & Developed with <i class="fas fa-heart" style="color:#e06b9a"></i> by Sharon Etuk</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ==================== BACK TO TOP ==================== -->
+  <button class="back-to-top" id="backToTop" aria-label="Back to top">
+    <i class="fas fa-arrow-up"></i>
+  </button>
+
+  <!-- ==================== CONTACT MODAL ==================== -->
+  <div class="modal-overlay" id="contactModal">
+    <div class="modal-box">
+      <button class="modal-close" id="modalClose"><i class="fas fa-times"></i></button>
+      <h3>Send Sharon a Message</h3>
+      <p>Fill the form below and she'll get back to you within 24 hours.</p>
+      <form id="modalContactForm" novalidate>
+        <div class="form-group">
+          <input type="text" name="name" placeholder="Your full name" required />
+        </div>
+        <div class="form-group">
+          <input type="email" name="email" placeholder="your@email.com" required />
+        </div>
+        <div class="form-group">
+          <textarea name="message" rows="4" placeholder="Your message..." required></textarea>
+        </div>
+        <button type="submit" class="btn-primary btn-full">
+          <i class="fas fa-paper-plane"></i> Send Message
+        </button>
+        <p class="form-note" id="modalFormStatus"></p>
+      </form>
+    </div>
+  </div>
+
+  <!-- ==================== REVIEW MODAL ==================== -->
+  <div class="modal-overlay" id="reviewModal">
+    <div class="modal-box">
+      <button class="modal-close" id="reviewModalClose"><i class="fas fa-times"></i></button>
+      <h3>Leave a Review</h3>
+      <p>Share your experience working with Sharon.</p>
+      <form id="reviewForm" novalidate>
+        <div class="form-group">
+          <input type="text" id="reviewName" placeholder="Your name" required />
+        </div>
+        <div class="form-group">
+          <input type="text" id="reviewRole" placeholder="Your role / company" />
+        </div>
+        <div class="form-group star-rating-group">
+          <label>Rating</label>
+          <div class="star-input" id="starInput">
+            <span data-val="1">★</span>
+            <span data-val="2">★</span>
+            <span data-val="3">★</span>
+            <span data-val="4">★</span>
+            <span data-val="5">★</span>
+          </div>
+        </div>
+        <div class="form-group">
+          <textarea id="reviewText" rows="4" placeholder="Write your review..." required></textarea>
+        </div>
+        <button type="submit" class="btn-primary btn-full">Submit Review</button>
+        <p class="form-note" id="reviewFormStatus"></p>
+      </form>
+    </div>
+  </div>
+
+  <!-- External JS -->
+  <script src="script.js"></script>
+</body>
+</html>
